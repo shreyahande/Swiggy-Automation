@@ -12,33 +12,4 @@ Technologies and Tools used:
   IDE: Eclipse
   Code Quality Detector: Sonar Lint		
 
-Project Structure:
-+---Swiggy-Automation
-    |
-    +---src
-    |    +---test
-    |	  |    +---java
-    |	  |    |    \---runner
-    |	  |	    |        \---TestRunner.java
-    |    |    +---resources
-    |    |	    |    \---features
-    |    |    |        \---*.feature
-    |    +---main
-    |    |    +---java
-    |    |    |    \---pageobjects
-    |    |    |    |    \---*.java
-    |    |    |    \---stepdefs
-    |    |    |    |    \---*.java
-    |    |    |    |---utilities
-    |    |    |    |    \---Helper.java
-    |    |    |    |    \---Browser.java
-    +---src
-    |
-    +---target
-    |
-    +---log4j.properties
-    |
-    +---pom.xml
-    |
-    +---readme.md
     |
