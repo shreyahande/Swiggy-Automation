@@ -11,5 +11,3 @@ Technologies and Tools used:
   Reporting Library: Cucumber Extent Reporter
   IDE: Eclipse
   Code Quality Detector: Sonar Lint		
-
-    |
